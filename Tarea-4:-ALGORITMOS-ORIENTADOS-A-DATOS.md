@@ -40,11 +40,6 @@
 
 <table class="egt">
   <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Domingo</th>
-  </tr>
-  <tr>
     <td>NRO. PASO</td>
     <td>ALGORITMO DE ANÁLISIS</td>
     <td>ALGORITMO ORIENTADO A DATOS</td>
@@ -60,19 +55,19 @@
     <td>Números,[1-n]</td>
  </tr>
   <tr>
-    <th>3.</th>
-    <th>Identificar los números mayores</th>
-    <th>Números,x[<1-n]</th>
+    <td>3.</td>
+    <td>Identificar los números mayores</td>
+    <td>Números,x[<1-n]</td>
   </tr>
   <tr>
     <td>4.</td>
     <td>Identificar los números menores</td>
     <td>Números,x[>1-n]</td>
-  </tr>
+ </tr>
   <tr>
-    <td>5./td>
-    <td>Ordenar los números empezando por el mayor y terminando con menor de los números</td>
-    <td>Número,x[{<1-n},{>1-n}]</td>
+    <td>5.</td>
+    <td>Ordernar los númers de mayor a menor</td>
+    <td>Números,x{[>1-n],[>1-n}]</td>
   </tr>
   <tr>
     <td>6.</td>
@@ -83,26 +78,75 @@
     <td>7.</td>
     <td>Fin</td>
     <td>Fin</td>
-</tr>
 
 <table class="egt">
   <tr>
-    <th>Hoy</th>
-    <th>Mañana</th>
-    <th>Domingo</th>
+    <th>NRO.PASO</th>
+    <th>ALGORTMO DE ANÁLISIS</th>
+    <th>ALGORTIMO ORIENTADO A DATOS</th>
   </tr>
   <tr>
-    <td>Soleado</td>
-    <td>Mayormente soleado</td>
-    <td>Parcialmente nublado</td>
+    <td>1.</td>
+    <td>INICIO</td>
+    <td>INICIO</td>
   </tr>
   <tr>
-    <td>19°C</td>
-    <td>17°C</td>
-    <td>12°C</td>
+    <td>2.</td>
+    <td>Leer los tres promedios</td>
+    <td>Promedios,d[1-40]</td>
   </tr>
   <tr>
-    <td>E 13 km/h</td>
-    <td>E 11 km/h</td>
-    <td>S 16 km/h</td>
+    <td>3.</td>
+    <td>Sumar los tres promedios (P1+P2+P3)</td>
+    <td>(Suma total,d[1-40]):Sumar los tres promedios(P1+P2+P3)</td>
+   </tr>
+  <tr>
+    <td>4.</td>
+    <td>La suma de tres promedios dividirlos para tres(PT/3)</td>
+    <td>Promedio, d[1-40]): dividir PT dividido para 3</td>
   </tr>
+  <tr>
+    <td>5.</td>
+    <td>Escribir el promedio</td>
+    <td>Escribo el total (promedio_total)</td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td>Fin</td>
+    <td>Fin</td>
+
+<table class="egt">
+  <tr>
+    <th>NRO.PASO</th>
+    <th>ALGORTMO DE ANÁLISIS</th>
+    <th>ALGORTIMO ORIENTADO A DATOS</th>
+  </tr>
+  <tr>
+    <td>1.</td>
+    <td>INICIO</td>
+    <td>INICIO</td>
+  </tr>
+  <tr>
+    <td>2.</td>
+    <td>Leer los catetos</td>
+    <td>Catetos,i^1-n]</td>
+  </tr>
+  <tr>
+    <td>3.</td>
+    <td>Remplazar los valores en la fórmula</td>
+    <td>Remplazo,i[1-n]</td>
+ </tr>
+  <tr>
+    <td>4.</td>
+    <td>Resolverla fórmula para encontrar la hipotenusa</td>
+    <td>(Resolución,i[1-n]): sacar el cuadrado de A y B y sumarlos (A^2+B^2)</td>
+  </tr>
+  <tr>
+    <td>5.</td>
+    <td>Escribir el valor de la hipotenusa</td>
+    <td>Resultado,i[1-n]</td>
+  </tr>
+  <tr>
+    <td>6.</td>
+    <td>Fin</td>
+    <td>Fin</td>
