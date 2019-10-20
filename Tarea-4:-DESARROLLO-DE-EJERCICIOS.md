@@ -98,4 +98,41 @@ e) 4 * ((income – expense) + 2) + 10
    16+10
 
    26
+
+# EJERCICIOS DE INTRODUCCIÓN A LA PROGRAMACIÓN
+##EJERCICIO 05.01
+Resuelva las expresiones, una por una, en orden de precedencia. subraye en cada línea la expresión que ha de resolver.
+1. 48 + 25 * 10/ 4 + 5
+
+   48 + 250 / 4+5
+
+   298 / 9
+
+    33.11
+
+2. 50 / 5 > 30 v 2 = 2
+
+   10 > 30 v 2 = 2
+
+   False v True
+
+   True
+
+3. ( 20 + 30 ) / ( 10 * ( 4 / 2 ) )
+
+    40 / ( 10 * 2 )
+
+    40 / 20
+
+       2
+
+4. ¬ ( " a " = " A " v ( 20 * 30 * 50 > 10 * 40) ʌ ( 30^2 > 15^4 ) )
+
+   ¬(False v (30000 > 400 ) ʌ ( 900 > 50625 )
+
+   ¬ ( False v False )
+
+    True v True
+
+     True
    
