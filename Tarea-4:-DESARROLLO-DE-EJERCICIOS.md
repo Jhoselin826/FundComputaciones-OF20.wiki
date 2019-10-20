@@ -100,7 +100,8 @@ e) 4 * ((income – expense) + 2) + 10
    26
 
 # EJERCICIOS DE INTRODUCCIÓN A LA PROGRAMACIÓN
-##EJERCICIO 05.01
+
+## EJERCICIO 05.01
 Resuelva las expresiones, una por una, en orden de precedencia. subraye en cada línea la expresión que ha de resolver.
 1. 48 + 25 * 10/ 4 + 5
 
