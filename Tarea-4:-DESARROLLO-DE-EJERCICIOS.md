@@ -140,9 +140,14 @@ Resuelva las expresiones, una por una, en orden de precedencia. subraye en cada 
 ### 05.02. Represente, utilizando los operadores y los símbolos de lógica simbólicas, las expresiones que se proponen.
 
 1. MontoCompra es igual a PrecioProducto multiplicado por el PrecioUnitario, menos el MontoDescuento que se haya autorizado.
+
     MontoCompra=(PercioProducto*PrecioUnitario)-MontoDescuento
+
 2.AutorizaciónCredito sólo es posible si MontoCompra es menos que CréditoDisponible.
+
      AutorizaciónCredito<=>(<CréditoDisponible)
+
 3.RechazoCredito es lo contraio a AutorizaciónCrédito.
+
    RechazoCredito(-AutorizaciónCrédito)
    
