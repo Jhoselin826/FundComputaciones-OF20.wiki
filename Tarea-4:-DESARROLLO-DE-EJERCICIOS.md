@@ -2,7 +2,7 @@
 ##  EJERCICIO 1.-
 Explique por qué cada uno de los siguientes puede ser o no un nombre de variable adecuado para usted. 
 
-a) d: No ya que no tiene claro una palabra y solo tiene una letra y no se puede considerar una variable.
+a) d: Si puede ser pero solo tiene una letra y no se puede considerar una variable.
 
 b) dsctamt: Si puede ser un nombre de variable pero no es muy recomendable usarlo así.
 
@@ -21,39 +21,39 @@ h) 2013Discountyear:Si ya que especifica bien sus palabras
 ## EJERCICIO 2. 
 Si productCost y productPrice son variables numéricas y productName es una variable de cadena, ¿cuáles de las siguientes declaraciones son asignaciones válidas? Si una declaración no lo es, explique por qué no. 
 
-a) productCost = 100 
+a) productCost = 100 : Es correcta
 
-b) productPrice = productCost 
+b) productPrice = productCost : Es correcta
 
-c) productPrice = productName 
+c) productPrice = productName : Es incorrecta ya que tiene una variable cadena en vez de numérica.
 
-d) productPrice = “24.95” 
+d) productPrice = “24.95” : Es correcta
 
 e) 15.67 = productCost: No esta bien declarada la variable ya que primero va "productCost" y luego su valor.
 
-f) productCost = $1,345.52 
+f) productCost = $1,345.52 : Es correcta.
 
-g) productCost = productPrice - 10 
+g) productCost = productPrice - 10 : Es correcta
 
-h) productName = “tapete para ratón”
+h) productName = “tapete para ratón” : Es correcta
  
-i) productCost + 20 = productPrice 
+i) productCost + 20 = productPrice : Es correcta
 
-j) productName = 3-inch nails 
+j) productName = 3-inch nails : Es incorrecta ya que es una variable tipo cadena y debe ir en comillas.
 
-k) productName = 43 
+k) productName = 43 : No es correcto ya que es variable de tipo cadena.
 
-l) productName = “44” 
+l) productName = “44” : Es correcto
 
-m) “99” = productName: No esta bien declarada la variable ya que primero va "productName" y luego su valor.
+m) “99” = productName: : Es correcto
 
-n) productName = brush
+n) productName = brush : No es correcta por que debe ser escrita en comillas.
  
-o) battery = productName
+o) battery = productName : No es correcto por que debe ser escrita en comillas.
  
 p) productPrice = productPrice No esta bien declarada la variable ya que no puede repetirse la variable.
 
-q) productName = productCost 79 
+q) productName = productCost 79 :  Es correcta
 
 ### EJERCICIO 3.
 Suponga que income = 8 y expense = 6. ¿Cuál es el valor de cada una de las siguientes expresiones? 
@@ -136,4 +136,13 @@ Resuelva las expresiones, una por una, en orden de precedencia. subraye en cada 
     True v True
 
      True
+
+### 05.02. Represente, utilizando los operadores y los símbolos de lógica simbólicas, las expresiones que se proponen.
+
+1. MontoCompra es igual a PrecioProducto multiplicado por el PrecioUnitario, menos el MontoDescuento que se haya autorizado.
+    MontoCompra=(PercioProducto*PrecioUnitario)-MontoDescuento
+2.AutorizaciónCredito sólo es posible si MontoCompra es menos que CréditoDisponible.
+     AutorizaciónCredito<=>(<CréditoDisponible)
+3.RechazoCredito es lo contraio a AutorizaciónCrédito.
+   RechazoCredito(-AutorizaciónCrédito)
    
