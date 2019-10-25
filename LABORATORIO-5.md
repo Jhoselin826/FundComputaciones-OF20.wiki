@@ -49,7 +49,6 @@ IDENTIFICACIÓN DE VARIABLES.
 </table>
 
 
-DECLARACIÓN DE VARIABLES.
 INICIO.
 
 //Declaración de variables
@@ -86,3 +85,109 @@ INICIO.
   "Es:", +total
 
 Final
+
+### Conversion de Litos a Galones
+
+ALGORITMO EN LENGUAJE NATURAL
+1.Inicio.
+
+2.Ingrese el valor 1
+
+3.Ingrese el valor 2 
+
+4.Ingrese el valor 3
+
+5.Calcular el valor de la incógnita con una regla de tres
+
+6.Final 
+
+IDENTIFICACIÓN DE VARIABLES
+
+<table class="egt">
+  <tr>
+    <th scope="row">NOMBRE</th>
+    <th>DESCRIPCIÓN</th>
+    <th>TIPO DE DATO</th>
+    <th>TIPO DE VARIABLE</th>
+    <th>EXPRESIÓN CALCULO</th>
+  </tr>
+ <tr>
+    <th>valor1</th>
+    <td>Valor del primero</td>
+    <td> d[0-n]</</td>
+    <td>Entrada</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>valor2</th>
+    <td>Valor del segundo</td>
+    <td> d[0-n]</</td>
+    <td>Entrada</td>
+    <td></td>
+  </tr>
+  <tr>
+    <th>Total</th>
+    <td>Incógnita X</td>
+    <td>d[0-n]</td>
+    <td>Proceso y salida</td>
+    <td>X(valor3*valor2)/valor1</td> 
+  </tr>
+</table>
+ 
+ALGORITMO ORIENTADO A DATOS.
+1.Inicio.
+
+2.valor1 ,d[0-n]
+
+3.valor2 ,d[0-n]
+
+4.valor3, d[0-n]
+
+5.Total, d[0-n]
+
+6.Final.
+
+DECLARACIÓN DE VARIABLES.
+
+Inicio
+
+//Declaración de variables
+
+valor1, d [0-n]
+
+valor2, d [0-n]
+
+valor3, d [0-n]
+
+total, d [0-n]
+
+//Inicialización de variables
+
+valor1<-0, valor2<-0, valor3<-0, total<-0
+
+//Entrada de datos
+
+<< “Ingresar el Valor 1”
+
+>> valor1
+
+<< “Ingresar el Valor 2”
+
+>> valor2
+
+<< “Ingresar el Valor 3”
+
+>> valor3
+
+Respuesta<-(valor 3*valor2)/valor1
+
+<< “La conversión de litros a galones:”
+
++valor1,+valor2,+valor3,
+
+“Es:”,+total
+
+Final  
+
+
+
