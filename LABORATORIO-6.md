@@ -1,6 +1,7 @@
 # PRIMITIVAS ALGORÍTMICAS.
 ## EJERCICIO 3.7: CÁLCULO DEL ÁREA DE UN TRIÁNGULO.
 INICIO
+
 //Declaración de variables
 
 areTri, i[0-n]
