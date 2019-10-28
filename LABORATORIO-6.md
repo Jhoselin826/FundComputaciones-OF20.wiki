@@ -13,6 +13,8 @@ altura, i[0-n]
 
 areaTri<-0, base<-0, altura<-0
 
+//Entrada de datos
+
 <<"Ingresar el valor de la Base del triángulo."
 
 >>base
@@ -49,6 +51,8 @@ longCir, d[0-n]
 
 radCir<-0, longCir<-0, π<-3,1416
 
+//Entrada de datos
+
 <<"Ingresar el valor del radio de la circunferencia"
 
 >>radCir
@@ -84,6 +88,8 @@ volum, d[0-n]
 //Inicialización  de variables
 
 genera<-0, rad<-0, π<-3,1416, alt<-0, volum<-0
+
+//Entrada de datos
 
 <<"Ingresar el valor de la generatriz del cono"
 
@@ -126,6 +132,8 @@ c, d[0-n]
 
 c<-0, n<-0
 
+//Entrada de datos
+
 <<"Ingresar el valor del Numero de servidores"
 
 >>n
@@ -161,6 +169,8 @@ RT, d[0-n]
 //Inicialización  de variables
 
 R1<-0, R2<-0, RT<-0
+
+//Entrada de datos
 
 <<"Ingresar el valor de la resistencia 1"
 
@@ -204,6 +214,8 @@ g, d[0-n]
 //Inicialización  de variables
 
 R<-0, rM<-0, π<-3,1416, ar<-0, g<-0
+
+//Entrada de datos
 
 <<"Ingresar el valor del radio mayor"
 
@@ -256,6 +268,8 @@ VP, d[0-n]
 
 c<-0, t<-7/100, n<-0, k<-0, VP<-0
 
+//Entrada de datos
+
 <<"Ingresar el valor del capital"
 
 >>c
@@ -291,6 +305,8 @@ c, d[0-n]
 //Inicialización  de variables
 
 d<-0, n<-0, c<-3,1416
+
+//Entrada de datos
 
 <<"Ingresar el valor del dígitos a descifrar"
 
