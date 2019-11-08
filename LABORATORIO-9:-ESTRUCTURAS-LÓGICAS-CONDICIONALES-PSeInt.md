@@ -2,8 +2,7 @@
 
 ![](https://raw.githubusercontent.com/Jhoselin826/FundComputaciones-OF20/master/1.PNG)
 
-# i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como
-(temp1 − temp2) ∗ 0.01.
+# i ) Si la diferencia entre temp1 y temp2 excede 2.4, calcule error como (temp1 − temp2) ∗ 0.01.
 
 ![](https://raw.githubusercontent.com/Jhoselin826/FundComputaciones-OF20/master/2.PNG)
 
