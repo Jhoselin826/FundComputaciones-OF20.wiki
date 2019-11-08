@@ -570,6 +570,7 @@ Fin_Si
 Entrada: Tres números enteros.
 Ej: 4, 4, 4.
 Salida: No pueden ser los lados de un triángulos rectángulo.
+
 INICIO
 
 //Declaración de variables
@@ -842,7 +843,7 @@ Algoritmo
 
 FinAlgoritmo
 
-# 14. Escriba un algoritmo que clasifique un entero ledo del teclado de acuerdo a los siguientes puntos:
+# 14. Escriba un algoritmo que clasifique un entero leído del teclado de acuerdo a los siguientes puntos:
 a) Si es 30 o mayor, o negativo, visualice un mensaje en ese sentido;
 b) si es un numero primo, potencia de 2 o un número compuesto, visualice el mensaje correspondiente;
 c) si es 0 o 1, muestre “cero” o “unidad”, según corresponda.
@@ -855,8 +856,63 @@ Salida: 350000
 Entrada: 252
 Salida: 1260000
 
-# 18. Haga un programa que reciba como entrada tres n´umeros y diga si hay alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cu´al es.
+# 18. Haga un programa que reciba como entrada tres números y diga si hay alguno que sea múltiplo de los otros dos; en caso afirmativo debe decir cuál es.
 Entrada: 5, 3, 2
 Salida: No
 Entrada: 5, 20, 4
 Salida: Si, 20
+
+INICIO
+
+//Declaración de variables
+
+n1,i[0-n]
+
+n2,i[0-n]
+
+n3,i[0-n]
+
+//Inicialización de variables
+
+n1<-0, n2<-0, n3<-0
+
+//Entrada de datos
+
+<<"Ingrese el primer número"
+
+>>n1
+
+<<"Ingrese el segundo número"
+
+>>>n2
+
+<<"Ingrese el tercer número"
+
+>>n3
+
+//Proceso
+
+Si(n1*2=n3) entonces
+
+  >>"El número", +n1, "Es divisor de los otros 2 numeros"
+
+Sino
+
+  Si(n1*n3=n2)
+
+     >>"El número", +n2, "es divisor de los otros dos números"
+
+   Sino
+
+      Si(n2*n3=n1) entonces
+
+         >>"El número", +n3, "es divisor de los otros dos números"
+      Sino
+
+         >>"Ninguno de los números es un divisor para el resto"
+
+      Fin_Si
+
+  Fin_Si
+
+Fin_Si
