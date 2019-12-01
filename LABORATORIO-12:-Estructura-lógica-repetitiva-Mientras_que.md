@@ -10,4 +10,9 @@
 ## Realice una miniespecificación para leer las calificaciones de N alumnos y de- termine el número de aprobados y reprobados.
 ![](https://github.com/Jhoselin826/FundComputaciones-OF20/blob/master/Lab12/Captura2.PNG)
 # Realizar en PSINT —> Pág. 190, ejercicios: 3.125, 3.126, 3.127
- 
+ ## 3.125
+![](https://raw.githubusercontent.com/Jhoselin826/FundComputaciones-OF20/master/Lab12/3.125.PNG)
+## 3.126
+![](https://github.com/Jhoselin826/FundComputaciones-OF20/blob/master/Lab12/3.126.PNG?raw=true)
+## 3.127
+![](https://raw.githubusercontent.com/Jhoselin826/FundComputaciones-OF20/master/Lab12/3.127.PNG)
