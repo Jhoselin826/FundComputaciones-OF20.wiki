@@ -109,6 +109,8 @@ INICIO
 
      Fin_Para
 
+Fin
+
 # 7. Muestre el mínimo elemento de un array dado.
 Entrada: A = [4, 2, 6, 3, 7, 2].
 
